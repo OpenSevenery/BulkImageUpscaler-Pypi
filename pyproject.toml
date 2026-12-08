@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.21.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bulk-image-upscaler"
+version = "0.1.0"
+description = "Zero-dependency CLI and Python SDK for Bulk Image Upscaler: offline 4K/8K/print scale planning and batch AI image upscaling."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = [
+  "image-upscaler",
+  "bulk-image-upscaler",
+  "ai-upscaler",
+  "4k-upscaler",
+  "8k-upscaler",
+  "resolution-scaler",
+  "300-dpi",
+  "batch-image-processing",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Graphics",
+]
+dependencies = []
+
+[project.scripts]
+biu = "bulk_image_upscaler.cli:main"
+
+[project.urls]
+Homepage = "https://www.bulkimageupscaler.com/"
+"4K Image Upscaler" = "https://www.bulkimageupscaler.com/4k-image-upscaler"
+"Resolution Scaler" = "https://www.bulkimageupscaler.com/resolution-scaler"
+Pricing = "https://www.bulkimageupscaler.com/pricing"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bulk_image_upscaler"]
